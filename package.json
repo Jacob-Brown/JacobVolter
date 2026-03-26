@@ -16,7 +16,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
-    "start": "NODE_ENV=production node backend/server.js",
+    "start": "VITE_PORT=5173 concurrently \"vite\" \"NODE_ENV=development PORT=3000 node backend/server.js\"",
     "start:dev": "pnpm run dev"
   },
   "engines": {
