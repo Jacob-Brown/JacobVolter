@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # **JacobVolterGames**
 
 A unblocked gaming site for you that self hosts over 400+ games from reliable
@@ -177,6 +178,9 @@ If you would like to use one of the following buttons to deploy
 [![Contributors](https://contrib.rocks/image?repo=PeteZah-Games/PeteZahGames)](https://github.com/PeteZah-Games/PeteZahGames/graphs/contributors)
 =======
 # JacobVolter
+=======
+# JacobVolterReal
+>>>>>>> 895d1c71a3e50a9cd7ab50ee534ecdf579f58cdd
 
 
 
@@ -193,14 +197,22 @@ Already a pro? Just edit this README.md and make it your own. Want to make it ea
 
 ```
 cd existing_repo
+<<<<<<< HEAD
 git remote add origin https://gitlab.com/jb5211240/jacobvolter.git
+=======
+git remote add origin https://gitlab.com/jb5211240/jacobvolterreal.git
+>>>>>>> 895d1c71a3e50a9cd7ab50ee534ecdf579f58cdd
 git branch -M main
 git push -uf origin main
 ```
 
 ## Integrate with your tools
 
+<<<<<<< HEAD
 * [Set up project integrations](https://gitlab.com/jb5211240/jacobvolter/-/settings/integrations)
+=======
+* [Set up project integrations](https://gitlab.com/jb5211240/jacobvolterreal/-/settings/integrations)
+>>>>>>> 895d1c71a3e50a9cd7ab50ee534ecdf579f58cdd
 
 ## Collaborate with your team
 
@@ -269,4 +281,7 @@ For open source projects, say how it is licensed.
 
 ## Project status
 If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+<<<<<<< HEAD
 >>>>>>> aab3d90fb98e0e5c09bdef4575256cc7f5443e4c
+=======
+>>>>>>> 895d1c71a3e50a9cd7ab50ee534ecdf579f58cdd
