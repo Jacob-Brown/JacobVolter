@@ -55,7 +55,7 @@ const DEFAULT_PRESETS: Preset[] = [
   {
     id: "games",
     label: "Games",
-    url: "jacobvolter://games",
+    url: "jacobvolter://cmoingsoon",
     icon: "gamepad",
     builtIn: true,
   },
@@ -858,6 +858,8 @@ function NewTabPage({ onNavigate }: { onNavigate: (url: string) => void }) {
   );
 }
 
+
+
 // Adopts the scramjet iframe into a React container div.
 // The iframe is NEVER recreated — we just toggle display.
 function ScramjetFrame({ tab, isVisible }: { tab: Tab; isVisible: boolean }) {
@@ -937,7 +939,7 @@ function TabPane({
     tab.url === "about:blank" ||
     tab.url === "https://";
 
-  const isGames = tab.url === "jacobvolter://games";
+  const isGames = tab.url === "jacobvolter://development";
   const isAI = tab.url === "jacobvolter://ai";
   const isApps = tab.url === "jacobvolter://apps";
   const isMusic = tab.url === "jacobvolter://music";
@@ -950,22 +952,26 @@ function TabPane({
   const isReddit = tab.url.startsWith("https://www.reddit.com/") || tab.url.startsWith("https://reddit.com/") || tab.url.startsWith("reddit.com/");
 
   if (isGameViewer) {
-    const params = new URLSearchParams(tab.url.split("?")[1] || "");
-    const gameUrl = params.get("url") || "";
-    const gameTitle = params.get("title") || "";
-    return (
-      <div
-        className="absolute inset-0"
-        style={{ display: isVisible ? "block" : "none" }}
-      >
-        <GameViewerPage
-          url={gameUrl}
-          title={gameTitle}
-          onBack={() => onNavigate("jacobvolter://games")}
-        />
+  return (
+    <div
+      className="absolute inset-0"
+      style={{ display: isVisible ? "block" : "none" }}
+    >
+      <div className="flex min-h-screen items-center justify-center bg-muted">
+        <div className="text-center">
+          <h1 className="mb-4 text-4xl font-bold">Coming Soon!</h1>
+          <p className="mb-4 text-xl text-muted-foreground">Coming Soon</p>
+          <button
+            onClick={() => onNavigate("jacobvolter://development")}
+            className="text-primary underline hover:text-primary/90"
+          >
+            Return to Home
+          </button>
+        </div>
       </div>
-    );
-  }
+    </div>
+  );
+}
   if (isNewTab) {
     return (
       <div
