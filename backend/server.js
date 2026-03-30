@@ -169,6 +169,11 @@ app.get('/api/admin/users-full', (req, res) => {
   res.json({ users });
 });
 
+app.use(
+  '/storage/',
+  express.static(path.join(__dirname, '../storage'))
+);
+
 if (IS_DEV) {
   const { createProxyMiddleware } = await import('http-proxy-middleware');
   app.use('/', createProxyMiddleware({ target: `http://localhost:${VITE_PORT}`, changeOrigin: true, ws: false }));
@@ -176,6 +181,7 @@ if (IS_DEV) {
   app.use(express.static(path.join(__dirname, '../dist')));
   app.get('*', (_req, res) => res.sendFile(path.join(__dirname, '../dist/index.html')));
 }
+
 
 const wsConnections = new Map();
 const MAX_WS_PER_IP = 100;
